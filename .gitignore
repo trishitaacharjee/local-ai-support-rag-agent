@@ -20,7 +20,9 @@ ENV/
 frontend/.next/
 frontend/out/
 frontend/build/
+frontend/next-env.d.ts
 .next/
+next-env.d.ts
 
 # Local ChromaDB & QA audit storage
 backend/chroma_db/
